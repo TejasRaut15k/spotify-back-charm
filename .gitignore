@@ -1,0 +1,19 @@
+# PlatformIO build artifacts
+.pio/
+.vscode/
+
+# Spotify tokens & cache
+.cache_deck/
+.cache
+config.json
+
+# Environment / secrets
+.env
+src/config.h
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
